@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/colleges";
+const API = "https://college-discovery-platform-7n7f.onrender.com/api/colleges";
 
 export const getColleges = async (
   search = "",

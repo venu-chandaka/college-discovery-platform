@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/predictor";
+const API = "https://college-discovery-platform-7n7f.onrender.com/api/predictor";
 
 export const predictColleges = async (
   exam,
