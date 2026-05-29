@@ -1,0 +1,62 @@
+import axios from "axios";
+
+const API =
+  "http://localhost:5000/api/users";
+
+export const saveCollegeAPI = async (
+  id,
+  token
+) => {
+
+  const response = await axios.post(
+
+    `${API}/save/${id}`,
+
+    {},
+
+    {
+      headers: {
+        Authorization: `Bearer ${token}`,
+      },
+    }
+
+  );
+
+  return response.data;
+};
+
+export const getSavedCollegesAPI =
+  async (token) => {
+
+    const response = await axios.get(
+
+      `${API}/saved`,
+
+      {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      }
+
+    );
+
+    return response.data;
+};
+
+export const removeSavedCollegeAPI =
+  async (id, token) => {
+
+    const response = await axios.delete(
+
+      `${API}/saved/${id}`,
+
+      {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      }
+
+    );
+
+    return response.data;
+};
